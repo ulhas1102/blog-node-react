@@ -1,0 +1,145 @@
+/* ============================================
+   THEME.CSS — Light & Dark Theme Variables
+   Toggle: add class "dark" to <html> element
+   ============================================ */
+
+/* ---------- LIGHT THEME (default) ---------- */
+:root {
+    /* Primary Palette */
+    --primary: #6366f1;
+    --primary-light: #818cf8;
+    --primary-dark: #4f46e5;
+    --primary-50: rgba(99, 102, 241, 0.05);
+    --primary-100: rgba(99, 102, 241, 0.1);
+    --primary-200: rgba(99, 102, 241, 0.15);
+    --primary-gradient: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    --primary-gradient-hover: linear-gradient(135deg, #7c8ff0 0%, #8a5db0 100%);
+
+    /* Accent */
+    --accent: #8b5cf6;
+    --accent-light: #a78bfa;
+
+    /* Backgrounds */
+    --bg-body: #f1f5f9;
+    --bg-surface: #ffffff;
+    --bg-surface-hover: #f8fafc;
+    --bg-surface-active: #f1f5f9;
+    --bg-elevated: #ffffff;
+
+    /* Sidebar */
+    --sidebar-bg: #0f172a;
+    --sidebar-surface: rgba(255, 255, 255, 0.04);
+    --sidebar-surface-hover: rgba(255, 255, 255, 0.07);
+    --sidebar-surface-active: rgba(99, 102, 241, 0.15);
+    --sidebar-border: rgba(255, 255, 255, 0.06);
+    --sidebar-text: #94a3b8;
+    --sidebar-text-hover: #e2e8f0;
+    --sidebar-text-active: #ffffff;
+    --sidebar-section: #475569;
+
+    /* Text */
+    --text-primary: #0f172a;
+    --text-secondary: #475569;
+    --text-tertiary: #94a3b8;
+    --text-inverse: #ffffff;
+    --text-link: #6366f1;
+
+    /* Borders */
+    --border-default: #e2e8f0;
+    --border-light: #f1f5f9;
+    --border-focus: #818cf8;
+    --border-focus-ring: rgba(99, 102, 241, 0.2);
+
+    /* Shadows */
+    --shadow-color-1: rgba(0, 0, 0, 0.06);
+    --shadow-color-2: rgba(0, 0, 0, 0.04);
+    --shadow-dropdown: 0 20px 60px -15px rgba(0, 0, 0, 0.15), 0 0 0 1px rgba(0, 0, 0, 0.02);
+
+    /* Glass */
+    --glass-bg: rgba(255, 255, 255, 0.82);
+    --glass-blur: 14px;
+    --glass-border: rgba(0, 0, 0, 0.06);
+
+    /* Scrollbar */
+    --scrollbar-thumb: #cbd5e1;
+    --scrollbar-thumb-hover: #94a3b8;
+
+    /* Skeleton */
+    --skeleton-base: #f1f5f9;
+    --skeleton-shine: #e2e8f0;
+
+    /* State Colors */
+    --success: #22c55e;
+    --warning: #f59e0b;
+    --danger: #ef4444;
+    --info: #3b82f6;
+
+    /* Layout */
+    --sidebar-width: 220px;
+    --sidebar-collapsed: 78px;
+    --header-height: 64px;
+    --footer-height: 48px;
+
+    /* Radius */
+    --radius-sm: 6px;
+    --radius-md: 10px;
+    --radius-lg: 14px;
+    --radius-xl: 18px;
+    --radius-full: 9999px;
+}
+
+/* ---------- DARK THEME ---------- */
+html.dark {
+    --primary-50: rgba(99, 102, 241, 0.08);
+    --primary-100: rgba(99, 102, 241, 0.14);
+    --primary-200: rgba(99, 102, 241, 0.2);
+
+    --bg-body: #0c0e1a;
+    --bg-surface: #151829;
+    --bg-surface-hover: #1c2038;
+    --bg-surface-active: #232744;
+    --bg-elevated: #1a1e32;
+
+    --sidebar-bg: #0a0c16;
+    --sidebar-surface: rgba(255, 255, 255, 0.03);
+    --sidebar-surface-hover: rgba(255, 255, 255, 0.06);
+    --sidebar-surface-active: rgba(99, 102, 241, 0.18);
+    --sidebar-border: rgba(255, 255, 255, 0.05);
+    --sidebar-section: #64748b;
+
+    --text-primary: #f1f5f9;
+    --text-secondary: #94a3b8;
+    --text-tertiary: #64748b;
+    --text-inverse: #0f172a;
+    --text-link: #818cf8;
+
+    --border-default: rgba(255, 255, 255, 0.07);
+    --border-light: rgba(255, 255, 255, 0.04);
+    --border-focus: #818cf8;
+    --border-focus-ring: rgba(99, 102, 241, 0.25);
+
+    --shadow-color-1: rgba(0, 0, 0, 0.3);
+    --shadow-color-2: rgba(0, 0, 0, 0.2);
+    --shadow-dropdown: 0 20px 60px -15px rgba(0, 0, 0, 0.5), 0 0 0 1px rgba(255, 255, 255, 0.05);
+
+    --glass-bg: rgba(21, 24, 41, 0.82);
+    --glass-blur: 14px;
+    --glass-border: rgba(255, 255, 255, 0.06);
+
+    --scrollbar-thumb: #334155;
+    --scrollbar-thumb-hover: #475569;
+
+    --skeleton-base: #1c2038;
+    --skeleton-shine: #252a44;
+}
+
+/* ---------- Theme Transition on Toggle ---------- */
+html.theme-transitioning,
+html.theme-transitioning *,
+html.theme-transitioning *::before,
+html.theme-transitioning *::after {
+    transition: background-color 0.4s ease,
+        color 0.3s ease,
+        border-color 0.3s ease,
+        box-shadow 0.3s ease !important;
+}
